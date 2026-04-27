@@ -6,15 +6,15 @@
 }
 
 :root {
-    --primary-color: #09701a;      /* Roxo principal */
-    --secondary-color: #58ea33;     /* Roxo claro */
-    --accent-color: #80fd6f;        /* Roxo accent */
-    --dark-bg: #1a1a1a;            /* Preto principal */
-    --darker-bg: #111111;           /* Preto mais escuro */
-    --light-text: #ffffff;          /* Texto claro */
-    --gray-text: #d1d5db;           /* Texto cinza */
-    --border-color: #374151;        /* Bordas */
-    --success-color: #10b981;       /* Verde para status */
+    --primary-color: #09701a;      
+    --secondary-color: #58ea33;     
+    --accent-color: #6be25b;       
+    --dark-bg: #1a1a1a;            
+    --darker-bg: #111111;           
+    --light-text: #ffffff;          
+    --gray-text: #d1d5db;           
+    --border-color: #374151;       
+    --success-color: #10b981;       
 }
 
 body {
@@ -46,8 +46,8 @@ body {
 }
 
 .nav-title {
-    color: var(--primary-color);
-    font-size: 1.5rem;
+    color: #ffffff;
+    font-size: 1.3rem;
     font-weight: bold;
 }
 
