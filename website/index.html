@@ -1,11 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DevOps Lab - Página Teste</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 </head>
+
 <body>
     <header>
         <nav class="navbar">
@@ -16,7 +19,7 @@
                     <a href="#about" class="nav-link">Sobre</a>
                     <a href="#docker" class="nav-link">Docker</a>
                     <a href="#aws" class="nav-link">AWS</a>
-                    <a href="#aws" class="nav-link">Perfil</a>
+                    <a href="#profile" class="nav-link">Perfil</a>
                 </div>
             </div>
         </nav>
@@ -26,8 +29,9 @@
         <section id="home" class="hero">
             <div class="container">
                 <h1 class="hero-title">Aplicação de estudos DevOps</h1>
-                <p class="hero-subtitle">Olá, esse projeto compõe uma série de estudos dos conceitos da cultura DevOps com Docker, 
-                    deploy na AWS utilizando EC2 e ECR. Para exemplificar essa página informa o status de uma simulação de aplicação instanciada.</p>
+                <p class="hero-subtitle">Olá, esse projeto faz parte de estudos dos conceitos da cultura DevOps
+                    com Docker, deploy na AWS utilizando EC2 e ECR. Para exemplificar essa página informa o status de uma simulação
+                    de aplicação instanciada. O site em questão existe apenas para exemplificar o objeto do processo.</p>
                 <div class="hero-buttons">
                     <button class="btn primary" onclick="showStatus()">Status do Container</button>
                     <button class="btn secondary" onclick="showInfo()">Informações</button>
@@ -74,6 +78,112 @@
                 </div>
             </div>
         </section>
+        <section id="profile" class="section">
+            <div class="container">
+                <h2 class="titulo-central">Samuel Cardoso</h2>
+
+                <!-- FOTO CENTRAL -->
+                <div class="perfil-foto-container">
+                    <img src="static/perfil.jpeg" alt="Foto de Samuel" class="perfil-foto">
+                </div>
+
+                <!-- CONTEÚDO EM COLUNAS -->
+                <div class="perfil-grid">
+
+                    <!-- ESQUERDA -->
+                    <div class="perfil-info">
+                        <h3>📌 Sobre</h3>
+                        <p>
+                            Bacharel em Engenharia de Software (ICEV - Instituto de Ensino Superior) e Administração
+                            (Estácio - Teresina),
+                            atuo com o desenvolvimento de software desde 2024, trabalhando essenciamente com Python,
+                            Javascript e Odoo no desenvolvimento
+                            de módulos customizados voltados para secretarias governamentais.
+                        </p>
+                        <h3>Contato</h3>
+                        <div><span><i class="devicon-github-original"></i> SamuelMatteusCardoso</span></div>
+                        <div><span><i class="devicon-linkedin-plain colored"></i> linkedin.com/samuel-mateus-cardoso</span></div>
+                        <div><span><i class="devicon-google-plain"></i> samuelmateuscardoso@gmail.com</span></div>
+                    </div>
+
+                    <!-- DIREITA -->
+                    <div class="perfil-skills">
+                        <h3>⚙️ Habilidades / Stacks</h3>
+
+                        <div class="skill">
+                            <span class="skill-label">
+                                <img
+                                    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+                                Python
+                            </span>
+
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <span class="skill-label-odoo">
+                                <img src="static/odoo (2).png" />
+                                Odoo
+                            </span>
+
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 90%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span><i class="devicon-docker-plain colored"></i></span>
+                            <span>Docker</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <span>
+                                <i class="devicon-postgresql-plain-wordmark colored"></i></span>
+                            <span>Postgres</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 80%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <span><i class="devicon-amazonwebservices-plain-wordmark colored"></i></span>
+                            <span>AWS (EC2 / ECR)</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 40%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <span><i class="devicon-linux-plain"></i></span>
+                            <span>Linux</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 50%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <span><i class="devicon-git-plain colored"></i></span>
+                            <span><i class="devicon-github-original-wordmark"></i></span>
+                            <span>Git / GitHub</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 85%;"></div>
+                            </div>
+                        </div>
+
+                        <div class="skill">
+                            <span>⚙️ CI/CD</span>
+                            <div class="progress">
+                                <div class="progress-bar" style="width: 40%;"></div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="footer">
@@ -84,4 +194,5 @@
 
     <script src="js/script.js"></script>
 </body>
+
 </html>

@@ -305,3 +305,82 @@ body {
 .card:nth-child(1) { animation-delay: 0.1s; }
 .card:nth-child(2) { animation-delay: 0.2s; }
 .card:nth-child(3) { animation-delay: 0.3s; }
+
+.perfil-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.perfil-info p {
+    margin-bottom: 15px;
+    line-height: 1.6;
+}
+
+.skill {
+    margin-bottom: 15px;
+}
+
+.progress {
+    background: #eee;
+    border-radius: 10px;
+    overflow: hidden;
+    height: 10px;
+}
+
+.progress-bar {
+    height: 10px;
+    background: #4CAF50;
+    border-radius: 10px;
+}
+
+.timeline {
+    margin-top: 50px;
+}
+
+.timeline-item {
+    margin-bottom: 20px;
+    padding-left: 15px;
+    border-left: 3px solid #4CAF50;
+}
+
+.perfil-foto-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.perfil-foto {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%; /* deixa redonda */
+    object-fit: cover; /* evita deformar */
+    border: 3px solid #4CAF50;
+}
+
+.skill-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* controla o tamanho do ícone */
+.skill-label img {
+    width: 20;
+    height: 20px;
+    object-fit: contain;
+}
+
+.skill-label-odoo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* controla o tamanho do ícone */
+.skill-label-odoo img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
